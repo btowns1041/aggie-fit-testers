@@ -214,5 +214,9 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
-  }
+  },
+  {"id": "marcus", "platform": "android", "profile": "NCAT sophomore, 19, budget Android phone with slightly larger text, checks the gym between classes and skims rather than reads.", "goal": "See how busy the gym is, then book a class for this week.", "locale": "en-US", "geo": [36.0726, -79.792], "device": {"name": "Small phone, Android 11, 130% font", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}},
+  {"id": "deja", "platform": "android", "profile": "NCAT grad student, 27, low vision, uses Android's largest font (200%) and high contrast.", "goal": "Read every screen and get her check-in code without zooming.", "locale": "en-US", "geo": [36.0726, -79.792], "device": {"name": "Pixel 7, Android 14, 200% font, high contrast", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}},
+  {"id": "tia", "platform": "ios", "profile": "NCAT freshman, 18, small iPhone in dark mode, impatient, taps first and reads later.", "goal": "Check in at the front desk and join a waitlist for a full class.", "locale": "en-US", "geo": [36.0726, -79.792], "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "dark"}},
+  {"id": "kofi", "platform": "ios", "profile": "Campus Rec front-desk student worker, 21, big iPhone with the largest standard text size, runs the kiosk on busy evenings.", "goal": "Run the front-desk kiosk: scan students in, unlock Banner ID entry with the staff PIN, and exit the kiosk.", "locale": "en-US", "geo": [36.0726, -79.792], "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "extra-extra-extra-large", "theme": "light"}}
 ]
